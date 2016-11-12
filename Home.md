@@ -1,6 +1,6 @@
 #graph-dsl
 
-Welcome to the graph-dsl wiki!
+Welcome to the graph-dsl wiki! graph-dsl is a quick and easy way to create graphs and perform algorithms on them. It creates a traditional set of vertices and edges and provides a lot of groovy magic to deal with them.
 
 ##Continuous Integration
 
