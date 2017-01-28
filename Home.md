@@ -3,7 +3,6 @@ Welcome to the graph-dsl wiki! graph-dsl is a quick and easy way to create graph
 #Status
 Master
 * [![Build Status](https://travis-ci.org/moaxcp/graph-dsl.svg?branch=master)](https://travis-ci.org/moaxcp/graph-dsl)
-
 Develop
 * [![Build Status](https://travis-ci.org/moaxcp/graph-dsl.svg?branch=develop)](https://travis-ci.org/moaxcp/graph-dsl)
 
@@ -18,7 +17,16 @@ graph-dsl uses travis-ci to build, test, and run static code analysis for sonarq
 
 ## Workflow
 
-This project uses gitflow-avh with github. Before a merge there should be a pull request made to check that it builds and to run sonar. Sonar will add comments for issues to the pull request.
+This project uses gitflow-avh with github pull requests. For these to work together some rules should be followed.
+
+* Pull requests are used to run checks and allow comments. Sonar adds comments for issues it finds.
+* For features pull requests should be made against develop.
+* For releases and hotfixes pull requests should be made against master.
+* Releases should be made for each feature merged. There should only be bug fixes release branch.
+* Documentation should be updated to reflect the new release.
+* Internal pull requests should not be merged through github.com. Instead, use gitflow to do the merge. Once gitflow merges the branches, github.com should be automatically marked as merged by github.com.
+
+I'm not sure how to handle external pull requests yet.
 
 # Issue with pull requests
 
