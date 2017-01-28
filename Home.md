@@ -20,6 +20,7 @@ graph-dsl uses travis-ci to build, test, and run static code analysis for sonarq
 This project uses gitflow-avh with github pull requests. For these to work together some rules should be followed.
 
 * Pull requests are used to run checks and allow comments. Sonar adds comments for issues it finds.
+* If a pull request resolves and issue it should have (resolve #X) to close the issue in github when it is merged.
 * For features pull requests should be made against develop.
 * For releases and hotfixes pull requests should be made against master.
 * Releases should be made for each feature merged. There should only be bug fixes release branch.
