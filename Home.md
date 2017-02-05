@@ -30,13 +30,18 @@ This project uses gitflow-avh with github pull requests. For these to work toget
 
 I'm not sure how to handle external pull requests yet.
 
-# features
+# feature
 
-# bugs
+# bugfix
 
-# hotfixes
+    git flow bugfix start <name of fix>
 
-# releases
+
+    git flow bugfix finish <name of fix> -k
+
+# hotfix
+
+# release
 
 Features and bug fixes should be released as soon as they are merged to develop. This is so they can be continuously delivered and to make semantic versioning much easier.
 
