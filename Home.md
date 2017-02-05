@@ -60,9 +60,17 @@ Perform all actions needed to complete the release. There should be very little 
 
 It is important to remember to update the README.md file with release information. Also ensure any changes to the usage section are made.
 
-Once the release is ready complete it.
+Once the release is ready complete it. Use `-k` to make sure the release branch can be pushed which merges the pull request.
 
+    git flow release finish <release name> -k
 
+Make sure all branches are pushed to github.
+
+    git push --all
+
+This should result in the pull request being merged.
+
+    git flow release delete <release name> -r
 
 # Issue with pull requests
 
