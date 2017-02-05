@@ -34,6 +34,8 @@ I'm not sure how to handle external pull requests yet.
 
 # bugfix
 
+bugfix branches are exactly like feature branches except they address a bug.
+
     git flow bugfix start <name of fix>
 
 
