@@ -56,6 +56,14 @@ This will create the branch on github and push it.
 
 Now a pull request should be created between the release branch and master. This is to review all of the changes before they are finally put into master. It also allows any issues filed to automatically be closed.
 
+Perform all actions needed to complete the release. There should be very little coding since the feature should already work. Fixing minor bugs is ok though.
+
+It is important to remember to update the README.md file with release information. Also ensure any changes to the usage section are made.
+
+Once the release is ready complete it.
+
+
+
 # Issue with pull requests
 
 The normal gitflow workflow [breaks pull requests in github](https://github.com/petervanderdoes/gitflow-avh/issues/201). Here is the workaround.
