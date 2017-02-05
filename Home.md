@@ -38,6 +38,8 @@ I'm not sure how to handle external pull requests yet.
 
 # releases
 
+Features and bug fixes should be released as soon as they are merged to develop. This is so they can be continuously delivered and to make semantic versioning much easier.
+
     git flow release start <new version number>
 
 This creates a release branch from develop. The version number is automatically "bumped" by the gradle git flow plugin: `apply plugin: 'com.github.amkay.gitflow'` an example of what the version is
