@@ -51,9 +51,9 @@ bugfix branches are exactly like feature branches except they address a bug.
 
 Features and bug fixes should be released as soon as they are merged to develop. This is so they can be continuously delivered and to make semantic versioning much easier.
 
-    git flow release start <new version number>
+    git flow release start <semantic version>
 
-Pick <new version number> according to [semantic versioning](http://semver.org/). Bugs should increment the 3rd digit. If a feature make breaking changes increment the major version if not increment the minor version.
+Pick `<semantic version>` according to [semantic versioning](http://semver.org/). Bugs should increment the 3rd digit. If a feature make breaking changes increment the major version if not increment the minor version.
 
 This creates a release branch from develop. The version number is automatically "bumped" by the gradle git flow plugin: `apply plugin: 'com.github.amkay.gitflow'` an example of what the version is
 
@@ -75,7 +75,7 @@ It is important to remember to update the README.md file with release informatio
 
 Once the release is ready complete it. Use `-k` to make sure the release branch can be pushed which merges the pull request.
 
-    git flow release finish <release name> -k
+    git flow release finish <semantic version> -k
 
 Make sure all branches and tags are pushed to github.
 
@@ -84,7 +84,7 @@ Make sure all branches and tags are pushed to github.
 
 This should result in the pull request being merged and a release being added to github. Delete the release branch.
 
-    git flow release delete <release name> -r
+    git flow release delete <semantic version> -r
 
 Edit the release in github updating it with release notes. If it is a pre-release mark it in github.
 
