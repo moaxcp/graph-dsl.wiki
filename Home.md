@@ -38,6 +38,14 @@ I'm not sure how to handle external pull requests yet.
 
 # releases
 
+    git flow release start <new version number>
+
+This creates a release branch from develop. The version number is automatically "bumped" by the gradle git flow plugin: `apply plugin: 'com.github.amkay.gitflow'` an example of what the version is
+
+    Inferred version 0.2.0-pre.7+sha.22c2439
+
+The version on the release branch is a pre-release. Once `git flow release finish` is called it becomes a real release.
+
 # Issue with pull requests
 
 The normal gitflow workflow [breaks pull requests in github](https://github.com/petervanderdoes/gitflow-avh/issues/201). Here is the workaround.
