@@ -64,13 +64,16 @@ Once the release is ready complete it. Use `-k` to make sure the release branch 
 
     git flow release finish <release name> -k
 
-Make sure all branches are pushed to github.
+Make sure all branches and tags are pushed to github.
 
     git push --all
+    git push --tags
 
-This should result in the pull request being merged.
+This should result in the pull request being merged and a release being added to github. Delete the release branch.
 
     git flow release delete <release name> -r
+
+Edit the release in github updating it with release notes. If it is a pre-release mark it in github.
 
 # Issue with pull requests
 
