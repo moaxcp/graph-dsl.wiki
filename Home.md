@@ -46,6 +46,14 @@ This creates a release branch from develop. The version number is automatically 
 
 The version on the release branch is a pre-release. Once `git flow release finish` is called it becomes a real release.
 
+Once a release branch is created it should be pushed to github.
+
+    git push --set-upstream origin release/0.2.0
+
+This will create the branch on github and push it.
+
+Now a pull request should be created between the release branch and master. This is to review all of the changes before they are finally put into master. It also allows any issues filed to automatically be closed.
+
 # Issue with pull requests
 
 The normal gitflow workflow [breaks pull requests in github](https://github.com/petervanderdoes/gitflow-avh/issues/201). Here is the workaround.
