@@ -30,6 +30,14 @@ This project uses gitflow-avh with github pull requests. For these to work toget
 
 I'm not sure how to handle external pull requests yet.
 
+# features
+
+# bugs
+
+# hotfixes
+
+# releases
+
 # Issue with pull requests
 
 The normal gitflow workflow [breaks pull requests in github](https://github.com/petervanderdoes/gitflow-avh/issues/201). Here is the workaround.
