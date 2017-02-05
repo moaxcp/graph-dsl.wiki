@@ -49,6 +49,8 @@ Features and bug fixes should be released as soon as they are merged to develop.
 
     git flow release start <new version number>
 
+Pick <new version number> according to [semantic versioning](http://semver.org/). Bugs should increment the 3rd digit. If a feature make breaking changes increment the major version if not increment the minor version.
+
 This creates a release branch from develop. The version number is automatically "bumped" by the gradle git flow plugin: `apply plugin: 'com.github.amkay.gitflow'` an example of what the version is
 
     Inferred version 0.2.0-pre.7+sha.22c2439
