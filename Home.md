@@ -14,6 +14,10 @@ graph-dsl uses travis-ci to build, test, and run static code analysis for sonarq
 * [travis-ci page](https://travis-ci.org/moaxcp/graph-dsl)
 * [sonar page](https://sonarqube.com/dashboard/index?id=com.github.moaxcp%3Agraph-dsl)
 
+# Continuous Deployment
+
+This process is not in place yet but it should include automatic publishing from master to maven central.
+
 # Development
 
 ## Workflow
