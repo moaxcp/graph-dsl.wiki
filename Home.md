@@ -42,6 +42,7 @@ bugfix branches are exactly like feature branches except they address a bug.
 
     git flow bugfix start <name of fix>
 
+    git push --set-upstream origin <name of fix>
 
     git flow bugfix finish <name of fix> -k
 
