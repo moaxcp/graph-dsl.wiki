@@ -36,15 +36,21 @@ I'm not sure how to handle external pull requests yet.
 
 # feature
 
+    git flow feature start <name>
+
+    git push --set-upstream origin <name>
+
+    git flow feature finish <name>
+
 # bugfix
 
 bugfix branches are exactly like feature branches except they address a bug.
 
-    git flow bugfix start <name of fix>
+    git flow bugfix start <name>
 
-    git push --set-upstream origin <name of fix>
+    git push --set-upstream origin <name>
 
-    git flow bugfix finish <name of fix> -k
+    git flow bugfix finish <name> -k
 
 # hotfix
 
