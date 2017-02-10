@@ -20,3 +20,11 @@ graph.with {
 }
 ```
 
+Edges and vertices can be added with traits.
+
+```groovy
+graph.with {
+    vertex name: 'E', traits: [LinkedHashMap]
+    edge one: 'C', two: 'E', traits: [LinkedHashMap]
+}
+```
