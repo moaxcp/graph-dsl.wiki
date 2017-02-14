@@ -18,9 +18,7 @@ graph-dsl uses travis-ci to build, test, and run static code analysis for sonarq
 
 This process is not in place yet but it should include automatic publishing from master to maven central.
 
-# Development
-
-## Workflow
+# Workflow
 
 This project uses gitflow-avh with github pull requests. For these to work together some rules should be followed.
 
@@ -34,7 +32,18 @@ This project uses gitflow-avh with github pull requests. For these to work toget
 
 I'm not sure how to handle external pull requests yet.
 
-# feature
+## Issue with pull requests
+
+The normal gitflow workflow [breaks pull requests in github](https://github.com/petervanderdoes/gitflow-avh/issues/201). Here is the workaround.
+
+```
+//use the -k flag to keep the feature branch
+git flow feature finish test -k
+//after all the merging is done, the PR should be marked as 'merged', so you can delete the remote branch
+git flow feature delete test -r
+```
+
+## feature
 
     git flow feature start <name>
 
@@ -42,7 +51,7 @@ I'm not sure how to handle external pull requests yet.
 
     git flow feature finish <name>
 
-# bugfix
+## bugfix
 
 bugfix branches are exactly like feature branches except they address a bug.
 
@@ -52,9 +61,9 @@ bugfix branches are exactly like feature branches except they address a bug.
 
     git flow bugfix finish <name> -k
 
-# hotfix
+## hotfix
 
-# release
+## release
 
 Features and bug fixes should be released as soon as they are merged to develop. This is so they can be continuously delivered and to make semantic versioning much easier.
 
@@ -95,13 +104,4 @@ This should result in the pull request being merged and a release being added to
 
 Edit the release in github updating it with release notes. If it is a pre-release mark it in github.
 
-# Issue with pull requests
 
-The normal gitflow workflow [breaks pull requests in github](https://github.com/petervanderdoes/gitflow-avh/issues/201). Here is the workaround.
-
-```
-//use the -k flag to keep the feature branch
-git flow feature finish test -k
-//after all the merging is done, the PR should be marked as 'merged', so you can delete the remote branch
-git flow feature delete test -r
-```
