@@ -45,11 +45,21 @@ git flow feature delete test -r
 
 ## feature
 
+Features should be created to implement new api changes. The changes should be limited in scope and specified in a issue on github. This is to help facilitate continuous delivery of features.
+
     git flow feature start <name>
+
+This will start a feature. The name should limit the scope of what api changes are made. Once a feature is created it is a good idea to push the branch to github.
 
     git push --set-upstream origin <name>
 
-    git flow feature finish <name>
+A pull request should be created to compare the feature branch to develop. This will start the code review process and allow all automated checks to be performed against the changes for each push. When the feature is complete it should be merged back into develop with the finish command. The `-k` option is used so the pull request can show as merged rather than closed in github.
+
+    git flow feature finish <name> -k
+
+Once the feature is finished and pushed to github delete the branch.
+
+    git flow feature delete <name>
 
 ## bugfix
 
