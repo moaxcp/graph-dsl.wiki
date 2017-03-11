@@ -7,16 +7,12 @@ Welcome to the graph-dsl wiki! graph-dsl is a quick and easy way to create graph
 ##Develop
 * [![Build Status](https://travis-ci.org/moaxcp/graph-dsl.svg?branch=develop)](https://travis-ci.org/moaxcp/graph-dsl)
 
-#Continuous Integration
+#Continuous Delivery
 
-graph-dsl uses travis-ci to build, test, and run static code analysis for sonarqube.
+graph-dsl uses travis-ci to build, test, run static code analysis, and publish to maven central.
 
 * [travis-ci page](https://travis-ci.org/moaxcp/graph-dsl)
 * [sonar page](https://sonarqube.com/dashboard/index?id=com.github.moaxcp%3Agraph-dsl)
-
-# Continuous Deployment
-
-This process is not in place yet but it should include automatic publishing from master to maven central.
 
 # Workflow
 
