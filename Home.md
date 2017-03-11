@@ -7,14 +7,6 @@ Welcome to the graph-dsl wiki! graph-dsl is a quick and easy way to create graph
 ##Develop
 * [![Build Status](https://travis-ci.org/moaxcp/graph-dsl.svg?branch=develop)](https://travis-ci.org/moaxcp/graph-dsl)
 
-#Continuous Delivery
-
-graph-dsl uses travis-ci to build, test, run static code analysis, and publish to nexus.
-
-* [travis-ci page](https://travis-ci.org/moaxcp/graph-dsl)
-* [sonar page](https://sonarqube.com/dashboard/index?id=com.github.moaxcp%3Agraph-dsl)
-* [sonatype page](https://oss.sonatype.org/content/groups/public/com/github/moaxcp/graph-dsl/)
-
 # Workflow
 
 This project uses gitflow-avh with github pull requests. For these to work together some rules should be followed.
