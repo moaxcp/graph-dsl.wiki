@@ -51,7 +51,7 @@ This should change the merge request to the merged status.
 
 Once the feature is finished and pushed to github delete the branch.
 
-    git flow feature delete <name>
+    git flow feature delete <name> -r
 
 ## bugfix
 
