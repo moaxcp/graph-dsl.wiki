@@ -35,7 +35,15 @@ A pull request should be created to compare the feature branch to develop. This 
 
     git flow feature finish <name> -k
 
-git flow will switch to develop and merge the feature. Develop still needs to be pushed to github.
+git flow will switch to develop and merge the feature. Do not push develop right away. Instead, create a release so we only release this new feature.
+
+    git flow release start <version>
+
+Now switch back to develop
+
+    git checkout develop
+
+Develop still needs to be pushed to github.
 
     git push
 
