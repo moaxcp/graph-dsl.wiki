@@ -39,13 +39,9 @@ git flow will switch to develop and merge the feature. Do not push develop right
 
     git flow release start <version>
 
-Now switch back to develop
+Develop still needs to be pushed to github. It may be good to just push everything now.
 
-    git checkout develop
-
-Develop still needs to be pushed to github.
-
-    git push
+    git push --all
 
 This should change the merge request to the merged status.
 
