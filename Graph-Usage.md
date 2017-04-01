@@ -4,7 +4,45 @@ Graph is the main object within graph-dsl.
 def graph = new Graph()
 ```
 
-Edges and vertices my be added with the edge() and vertex() methods.
+The graph method is a good entry point to the dsl.
+
+```groovy
+import static graph.Graph.graph
+graph {
+    ...
+}
+```
+
+Edges and vertices my be added with the edge() and vertex() methods. These methods have many features.
+
+#Create two vertices and one edge
+
+```groovy
+vertex 'a'
+vertex 'b'
+edge 'a', 'b'
+```
+
+```groovy
+vertex {
+    name = 'a'
+    connectsTo 'b'
+}
+```
+
+```groovy
+vertex ('a') {
+    connectsTo 'b'
+}
+```
+
+```groovy
+edge 'a', 'b'
+```
+
+Create many vertices at once
+
+    vertex 'a', 'b', 'c'
 
 ```groovy
 graph.with {
