@@ -44,13 +44,11 @@ edge 'a', 'b'
 
     vertex 'a', 'b', 'c'
 
-```groovy
-graph.with {
-    vertex 'A'
-    vertex 'B'
-    vertex 'C'
-    vertex 'D'
+# Create a graph
 
+```groovy
+import static graph.Graph.graph
+graph {
     edge 'A', 'B'
     edge 'A', 'C'
     edge 'B', 'D'
