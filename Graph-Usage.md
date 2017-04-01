@@ -15,7 +15,7 @@ graph {
 
 Edges and vertices my be added with the edge() and vertex() methods. These methods have many features.
 
-#Create two vertices and one edge
+# Create two vertices and one edge
 
 ```groovy
 vertex 'a'
@@ -40,7 +40,7 @@ vertex ('a') {
 edge 'a', 'b'
 ```
 
-Create many vertices at once
+# Create many vertices at once
 
     vertex 'a', 'b', 'c'
 
