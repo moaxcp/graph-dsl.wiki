@@ -17,11 +17,14 @@ Edges and vertices my be added with the edge() and vertex() methods. These metho
 
 # Create two vertices and one edge
 
+## vertex(String) and edge(String, String)
 ```groovy
 vertex 'a'
 vertex 'b'
 edge 'a', 'b'
 ```
+
+## vertex(Closure)
 
 ```groovy
 vertex {
@@ -30,24 +33,29 @@ vertex {
 }
 ```
 
+## vertex(String, Closure)
 ```groovy
 vertex ('a') {
     connectsTo 'b'
 }
 ```
 
+## edge(String, String)
 ```groovy
 edge 'a', 'b'
 ```
 
 # Create many vertices at once
 
-    vertex 'a', 'b', 'c'
-
-# Create a graph
+## vertex(String...)
 
 ```groovy
-import static graph.Graph.graph
+vertex 'a', 'b', 'c'
+```
+
+# Create a graph using edge(String, String)
+
+```groovy
 graph {
     edge 'A', 'B'
     edge 'A', 'C'
@@ -56,7 +64,9 @@ graph {
 }
 ```
 
-Edges and vertices can be added with traits.
+# Traits
+
+Vertices and edges can have traits. Traits may add properties and methods.
 
 ```groovy
 graph.with {
