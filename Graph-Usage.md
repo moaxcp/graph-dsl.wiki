@@ -23,7 +23,7 @@ Graph graph = graph {
 }
 ```
 
-Edges and vertices my be added with the edge() and vertex() methods. These methods are overrides to configure the edge or vertex using a map, a closure, or both. The methods always return the edge or vertex.
+Edges and vertices my be added with the edge() and vertex() methods. These methods are used to configure the edge or vertex using a map, a closure, or both. The methods always return the edge or vertex for further configuration.
 
 # Create two vertices and one edge
 
