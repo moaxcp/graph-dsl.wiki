@@ -1,3 +1,5 @@
+# Create a graph
+
 Graph is the main object within graph-dsl.
 
 ```groovy
@@ -13,7 +15,15 @@ graph {
 }
 ```
 
-Edges and vertices my be added with the edge() and vertex() methods. These methods have many features.
+It return a graph you can use in the rest of you code.
+
+```groovy
+Graph graph = graph {
+    ...
+}
+```
+
+Edges and vertices my be added with the edge() and vertex() methods. These methods are overrides to configure the edge or vertex using a map, a closure, or both. The methods always return the edge or vertex.
 
 # Create two vertices and one edge
 
