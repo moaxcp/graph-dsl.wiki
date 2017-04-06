@@ -23,9 +23,9 @@ Graph graph = graph {
 }
 ```
 
-Edges and vertices my be added with the edge() and vertex() methods. These methods are used to configure the edge or vertex using a map, a closure, or both. The methods always return the edge or vertex for further configuration.
-
 # Create vertices and edges
+
+Edges and vertices my be added with the edge() and vertex() methods. These methods are used to configure the edge or vertex using a map, a closure, or both. The methods always return the edge or vertex for further configuration.
 
 ## vertex(String) and edge(String, String)
 ```groovy
