@@ -89,13 +89,25 @@ vertex('E') {
         value = 30
     }
 }
+edge('E', 'F') {
+    traits LinkedHashMap
+    config {
+        label = "edge between $one and $two"
+        weight = 10
+    }
+}
 ```
 
 Since the edge and vertex methods return the resulting object traits can also be configured from the object. The `<<` operator is overridden to make this easier.
 
 ```groovy
-vertex('E', traits: LinkedHashMap) << {
+vertex('E', traits:LinkedHashMap) << {
     label = 'vertex E'
     value = 30
+}
+
+edge('E', 'F', traits:LinkedHashMap) << {
+    label  = "edge between $one and $two"
+    weight = 10
 }
 ```
