@@ -25,13 +25,15 @@ Graph graph = graph {
 
 Edges and vertices my be added with the edge() and vertex() methods. These methods are used to configure the edge or vertex using a map, a closure, or both. The methods always return the edge or vertex for further configuration.
 
-# Create two vertices and one edge
+# Create vertices and edges
 
 ## vertex(String) and edge(String, String)
 ```groovy
 vertex 'a'
 vertex 'b'
+vertex 'c'
 edge 'a', 'b'
+edge 'a', 'c'
 ```
 
 ## vertex(Closure)
@@ -39,23 +41,22 @@ edge 'a', 'b'
 ```groovy
 vertex {
     name = 'a'
-    connectsTo 'b'
+    connectsTo 'b', 'c'
 }
 ```
 
 ## vertex(String, Closure)
 ```groovy
 vertex ('a') {
-    connectsTo 'b'
+    connectsTo 'b', 'c'
 }
 ```
 
 ## edge(String, String)
 ```groovy
 edge 'a', 'b'
+edge 'a', 'c'
 ```
-
-# Create many vertices at once
 
 ## vertex(String...)
 
