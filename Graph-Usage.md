@@ -66,20 +66,13 @@ graph {
 
 # Traits
 
-Vertices and edges can have traits. Traits may add properties and methods.
+Vertices and edges can have traits. Traits may add properties and methods. There are a few traits that come with graph-dsl or you can make your own.
 
 ```groovy
-graph.with {
-    vertex name: 'E', traits: [LinkedHashMap]
-    edge one: 'C', two: 'E', traits: [Weight]
+vertex('E') {
+    traits LinkedHashMap
+}
+edge ('C', 'E') {
+    traits Weight
 }
 ```
-
-A third set of methods for vertex and edge allows for a closure to be passed that allows a developer to configure the resulting vertex or edge.
-
-```groovy
-graph.with {
-    vertex name: 'E', traits: [LinkedHashMap], {
-        key = 'value'
-    }
-}
