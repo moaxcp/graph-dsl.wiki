@@ -86,3 +86,5 @@ edge ('C', 'E') {
     traits Weight
 }
 ```
+
+# Configuring traits
