@@ -64,17 +64,6 @@ edge 'a', 'c'
 vertex 'a', 'b', 'c'
 ```
 
-# Create a graph using edge(String, String)
-
-```groovy
-graph {
-    edge 'A', 'B'
-    edge 'A', 'C'
-    edge 'B', 'D'
-    edge 'C', 'D'
-}
-```
-
 # Traits
 
 Vertices and edges can have traits. Traits may add properties and methods. There are a few traits that come with graph-dsl or you can make your own.
@@ -83,9 +72,30 @@ Vertices and edges can have traits. Traits may add properties and methods. There
 vertex('E') {
     traits LinkedHashMap
 }
-edge ('C', 'E') {
+edge('C', 'E') {
     traits Weight
 }
 ```
 
-# Configuring traits
+## Configuring traits
+
+Traits can be configured using a closure.
+
+```groovy
+vertex('E') {
+    traits LinkedHashMap
+    config {
+        label = 'vertex E'
+        value = 30
+    }
+}
+```
+
+Since the edge and vertex methods return the resulting object traits can also be configured from the object. The `<<` operator is overridden to make this easier.
+
+```groovy
+vertex('E', traits: LinkedHashMap) << {
+    label = 'vertex E'
+    value = 30
+}
+```
