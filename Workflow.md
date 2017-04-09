@@ -49,6 +49,8 @@ Once the feature is finished and pushed to github delete the branch.
 
     git flow feature delete <name> -r
 
+Continue with the release.
+
 ## bugfix
 
 bugfix branches are exactly like feature branches except they address a bug.
