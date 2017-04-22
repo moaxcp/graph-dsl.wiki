@@ -95,8 +95,8 @@ Once the release is ready complete it. Use `-k` to make sure the release branch 
 
 Make sure all branches and tags are pushed to github.
 
-    git push --all
     git push --tags
+    git push --all
 
 This should result in the pull request being merged and a release being added to github. Delete the release branch.
 
